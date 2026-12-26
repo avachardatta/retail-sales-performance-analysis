@@ -118,8 +118,7 @@ One page answering **when, who, why**:
 | `data/store_sales_raw.csv` | Raw data as received (74 rows, with quality issues) |
 | `01_cleaning_explore.ipynb` | Python cleaning and exploration (Steps 3-4) |
 | `data/store_sales_clean.csv` | Clean data (72 rows) |
-| `Cleaned_Store_Data.xlsx` | Excel KPIs, pivot tables and dashboard (Steps 5-6) |
 | `Retail_Sales_Performance_slides.pdf` | 12-slide case study (LinkedIn carousel) |
-| `images/dashboard_preview.png` | Dashboard layout |
+| `images/dashboard_preview.png` | Excel dashboard (Steps 5-6; the .xlsx workbook is not in this repo) |
 
 *Data: practice dataset for a fictional 4-store retail chain, built for this project.*
